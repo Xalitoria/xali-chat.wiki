@@ -1,1 +1,1 @@
-**XaliChat** · [Repository](https://github.com/Xalitoria/xali-chat) · [README](https://github.com/Xalitoria/xali-chat/blob/main/README.md) · [Releases](https://github.com/Xalitoria/xali-chat/releases) · [Issues](https://github.com/Xalitoria/xali-chat/issues)
+Documentation has moved to **[wiki.xalitoria.com/xali-chat/](https://wiki.xalitoria.com/xali-chat/)** · [All Xalitoria Docs](https://wiki.xalitoria.com/)

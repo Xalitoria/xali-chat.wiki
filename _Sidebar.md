@@ -1,22 +1,13 @@
-### Overview
-- [Home](Home)
+**XaliChat**
 
-### Setup
-- [Installation](Installation)
-- [Configuration](Configuration)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-chat/).
 
-### Features
-- [Channels and Formatting](Channels-and-Formatting)
-- [Announcements and Network](Announcements-and-Network)
-- [Placeholders](Placeholders)
-
-### Reference
-- [Commands and Permissions](Commands-and-Permissions)
-- [Public API](Public-API)
-- [Troubleshooting](Troubleshooting)
-
-### Links
-- [Repository](https://github.com/Xalitoria/xali-chat)
-- [README](https://github.com/Xalitoria/xali-chat/blob/main/README.md)
-- [Releases](https://github.com/Xalitoria/xali-chat/releases)
-- [Issues](https://github.com/Xalitoria/xali-chat/issues)
+- [Overview](https://wiki.xalitoria.com/xali-chat/)
+- [Installation](https://wiki.xalitoria.com/xali-chat/installation/)
+- [Configuration](https://wiki.xalitoria.com/xali-chat/configuration/)
+- [Channels and Formatting](https://wiki.xalitoria.com/xali-chat/channels-and-formatting/)
+- [Announcements and Network](https://wiki.xalitoria.com/xali-chat/announcements-and-network/)
+- [Commands and Permissions](https://wiki.xalitoria.com/xali-chat/commands-and-permissions/)
+- [Placeholders](https://wiki.xalitoria.com/xali-chat/placeholders/)
+- [Public API](https://wiki.xalitoria.com/xali-chat/public-api/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-chat/troubleshooting/)
